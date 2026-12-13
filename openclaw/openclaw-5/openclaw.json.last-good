@@ -1,0 +1,1287 @@
+{
+  "gateway": {
+    "auth": {
+      "mode": "token",
+      "token": {
+        "source": "env",
+        "provider": "default",
+        "id": "OPENCLAW_GATEWAY_TOKEN"
+      }
+    },
+    "http": {
+      "endpoints": {
+        "chatCompletions": {
+          "enabled": true
+        },
+        "responses": {
+          "enabled": true,
+          "files": {
+            "allowUrl": false
+          },
+          "images": {
+            "allowUrl": true
+          }
+        }
+      }
+    },
+    "mode": "local",
+    "port": 18789,
+    "bind": "lan",
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    }
+  },
+  "session": {
+    "dmScope": "per-channel-peer",
+    "maintenance": {
+      "mode": "warn",
+      "pruneAfter": "1d",
+      "maxEntries": 5
+    }
+  },
+  "agents": {
+    "defaults": {
+      "envelopeTimezone": "local",
+      "envelopeTimestamp": "on",
+      "envelopeElapsed": "on",
+      "maxConcurrent": 30,
+      "reasoningDefault": "on",
+      "thinkingDefault": "medium",
+      "workspace": "/home/node/.openclaw/workspace",
+      "models": {
+        "qwen/qwen3.6-plus": {},
+        "qwen/qwen3.8-max": {},
+        "qwen/qwen4-max": {},
+        "custom-api-deepseek-com/deepseek-v4-flash": {},
+        "custom-api-deepseek-com/deepseek-flash": {},
+        "qwen/deepseek-v4.1-flash-1017": {}
+      },
+      "model": {
+        "primary": "qwen/deepseek-v4.1-flash-1017",
+        "fallbacks": [
+          "qwen/qwen3.6-plus"
+        ]
+      },
+      "memorySearch": {
+        "provider": "openai-compatible",
+        "model": "text-embedding-v2",
+        "remote": {
+          "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+          "apiKey": {
+            "source": "env",
+            "provider": "default",
+            "id": "QWEN_API_KEY"
+          }
+        }
+      }
+    },
+    "list": [
+      {
+        "id": "main",
+        "workspace": "/home/node/.openclaw/workspace",
+        "agentDir": "/home/node/.openclaw/agents/main/agent"
+      },
+      {
+        "id": "guihua601",
+        "workspace": "/home/node/.openclaw/workspace/guihua601",
+        "agentDir": "/home/node/.openclaw/agents/guihua601/agent"
+      },
+      {
+        "id": "guihua602",
+        "workspace": "/home/node/.openclaw/workspace/guihua602",
+        "agentDir": "/home/node/.openclaw/agents/guihua602/agent"
+      },
+      {
+        "id": "guihua603",
+        "workspace": "/home/node/.openclaw/workspace/guihua603",
+        "agentDir": "/home/node/.openclaw/agents/guihua603/agent"
+      },
+      {
+        "id": "guihua604",
+        "workspace": "/home/node/.openclaw/workspace/guihua604",
+        "agentDir": "/home/node/.openclaw/agents/guihua604/agent"
+      },
+      {
+        "id": "guihua605",
+        "workspace": "/home/node/.openclaw/workspace/guihua605",
+        "agentDir": "/home/node/.openclaw/agents/guihua605/agent"
+      },
+      {
+        "id": "guihua606",
+        "workspace": "/home/node/.openclaw/workspace/guihua606",
+        "agentDir": "/home/node/.openclaw/agents/guihua606/agent"
+      },
+      {
+        "id": "guihua607",
+        "workspace": "/home/node/.openclaw/workspace/guihua607",
+        "agentDir": "/home/node/.openclaw/agents/guihua607/agent"
+      },
+      {
+        "id": "guihua608",
+        "workspace": "/home/node/.openclaw/workspace/guihua608",
+        "agentDir": "/home/node/.openclaw/agents/guihua608/agent"
+      },
+      {
+        "id": "guihua609",
+        "workspace": "/home/node/.openclaw/workspace/guihua609",
+        "agentDir": "/home/node/.openclaw/agents/guihua609/agent"
+      },
+      {
+        "id": "guihua610",
+        "workspace": "/home/node/.openclaw/workspace/guihua610",
+        "agentDir": "/home/node/.openclaw/agents/guihua610/agent"
+      },
+      {
+        "id": "guihua611",
+        "workspace": "/home/node/.openclaw/workspace/guihua611",
+        "agentDir": "/home/node/.openclaw/agents/guihua611/agent"
+      },
+      {
+        "id": "guihua612",
+        "workspace": "/home/node/.openclaw/workspace/guihua612",
+        "agentDir": "/home/node/.openclaw/agents/guihua612/agent"
+      },
+      {
+        "id": "guihua613",
+        "workspace": "/home/node/.openclaw/workspace/guihua613",
+        "agentDir": "/home/node/.openclaw/agents/guihua613/agent"
+      },
+      {
+        "id": "guihua614",
+        "workspace": "/home/node/.openclaw/workspace/guihua614",
+        "agentDir": "/home/node/.openclaw/agents/guihua614/agent"
+      },
+      {
+        "id": "guihua615",
+        "workspace": "/home/node/.openclaw/workspace/guihua615",
+        "agentDir": "/home/node/.openclaw/agents/guihua615/agent"
+      },
+      {
+        "id": "guihua616",
+        "workspace": "/home/node/.openclaw/workspace/guihua616",
+        "agentDir": "/home/node/.openclaw/agents/guihua616/agent"
+      },
+      {
+        "id": "guihua617",
+        "workspace": "/home/node/.openclaw/workspace/guihua617",
+        "agentDir": "/home/node/.openclaw/agents/guihua617/agent"
+      },
+      {
+        "id": "guihua618",
+        "workspace": "/home/node/.openclaw/workspace/guihua618",
+        "agentDir": "/home/node/.openclaw/agents/guihua618/agent"
+      },
+      {
+        "id": "guihua619",
+        "workspace": "/home/node/.openclaw/workspace/guihua619",
+        "agentDir": "/home/node/.openclaw/agents/guihua619/agent"
+      },
+      {
+        "id": "guihua620",
+        "workspace": "/home/node/.openclaw/workspace/guihua620",
+        "agentDir": "/home/node/.openclaw/agents/guihua620/agent"
+      },
+      {
+        "id": "guihua621",
+        "workspace": "/home/node/.openclaw/workspace/guihua621",
+        "agentDir": "/home/node/.openclaw/agents/guihua621/agent"
+      },
+      {
+        "id": "guihua622",
+        "workspace": "/home/node/.openclaw/workspace/guihua622",
+        "agentDir": "/home/node/.openclaw/agents/guihua622/agent"
+      },
+      {
+        "id": "guihua623",
+        "workspace": "/home/node/.openclaw/workspace/guihua623",
+        "agentDir": "/home/node/.openclaw/agents/guihua623/agent"
+      },
+      {
+        "id": "guihua624",
+        "workspace": "/home/node/.openclaw/workspace/guihua624",
+        "agentDir": "/home/node/.openclaw/agents/guihua624/agent"
+      },
+      {
+        "id": "guihua625",
+        "workspace": "/home/node/.openclaw/workspace/guihua625",
+        "agentDir": "/home/node/.openclaw/agents/guihua625/agent"
+      },
+      {
+        "id": "guihua626",
+        "workspace": "/home/node/.openclaw/workspace/guihua626",
+        "agentDir": "/home/node/.openclaw/agents/guihua626/agent"
+      },
+      {
+        "id": "guihua627",
+        "workspace": "/home/node/.openclaw/workspace/guihua627",
+        "agentDir": "/home/node/.openclaw/agents/guihua627/agent"
+      },
+      {
+        "id": "guihua628",
+        "workspace": "/home/node/.openclaw/workspace/guihua628",
+        "agentDir": "/home/node/.openclaw/agents/guihua628/agent"
+      },
+      {
+        "id": "guihua629",
+        "workspace": "/home/node/.openclaw/workspace/guihua629",
+        "agentDir": "/home/node/.openclaw/agents/guihua629/agent"
+      },
+      {
+        "id": "guihua630",
+        "workspace": "/home/node/.openclaw/workspace/guihua630",
+        "agentDir": "/home/node/.openclaw/agents/guihua630/agent"
+      },
+      {
+        "id": "guihua631",
+        "workspace": "/home/node/.openclaw/workspace/guihua631",
+        "agentDir": "/home/node/.openclaw/agents/guihua631/agent"
+      },
+      {
+        "id": "guihua632",
+        "workspace": "/home/node/.openclaw/workspace/guihua632",
+        "agentDir": "/home/node/.openclaw/agents/guihua632/agent"
+      },
+      {
+        "id": "guihua633",
+        "workspace": "/home/node/.openclaw/workspace/guihua633",
+        "agentDir": "/home/node/.openclaw/agents/guihua633/agent"
+      },
+      {
+        "id": "guihua634",
+        "workspace": "/home/node/.openclaw/workspace/guihua634",
+        "agentDir": "/home/node/.openclaw/agents/guihua634/agent"
+      },
+      {
+        "id": "guihua635",
+        "workspace": "/home/node/.openclaw/workspace/guihua635",
+        "agentDir": "/home/node/.openclaw/agents/guihua635/agent"
+      },
+      {
+        "id": "guihua636",
+        "workspace": "/home/node/.openclaw/workspace/guihua636",
+        "agentDir": "/home/node/.openclaw/agents/guihua636/agent"
+      },
+      {
+        "id": "guihua637",
+        "workspace": "/home/node/.openclaw/workspace/guihua637",
+        "agentDir": "/home/node/.openclaw/agents/guihua637/agent"
+      },
+      {
+        "id": "guihua638",
+        "workspace": "/home/node/.openclaw/workspace/guihua638",
+        "agentDir": "/home/node/.openclaw/agents/guihua638/agent"
+      },
+      {
+        "id": "guihua639",
+        "workspace": "/home/node/.openclaw/workspace/guihua639",
+        "agentDir": "/home/node/.openclaw/agents/guihua639/agent"
+      },
+      {
+        "id": "guihua640",
+        "workspace": "/home/node/.openclaw/workspace/guihua640",
+        "agentDir": "/home/node/.openclaw/agents/guihua640/agent"
+      },
+      {
+        "id": "guihua641",
+        "workspace": "/home/node/.openclaw/workspace/guihua641",
+        "agentDir": "/home/node/.openclaw/agents/guihua641/agent"
+      },
+      {
+        "id": "guihua642",
+        "workspace": "/home/node/.openclaw/workspace/guihua642",
+        "agentDir": "/home/node/.openclaw/agents/guihua642/agent"
+      },
+      {
+        "id": "guihua643",
+        "workspace": "/home/node/.openclaw/workspace/guihua643",
+        "agentDir": "/home/node/.openclaw/agents/guihua643/agent"
+      },
+      {
+        "id": "guihua644",
+        "workspace": "/home/node/.openclaw/workspace/guihua644",
+        "agentDir": "/home/node/.openclaw/agents/guihua644/agent"
+      },
+      {
+        "id": "guihua645",
+        "workspace": "/home/node/.openclaw/workspace/guihua645",
+        "agentDir": "/home/node/.openclaw/agents/guihua645/agent"
+      },
+      {
+        "id": "guihua646",
+        "workspace": "/home/node/.openclaw/workspace/guihua646",
+        "agentDir": "/home/node/.openclaw/agents/guihua646/agent"
+      },
+      {
+        "id": "guihua647",
+        "workspace": "/home/node/.openclaw/workspace/guihua647",
+        "agentDir": "/home/node/.openclaw/agents/guihua647/agent"
+      },
+      {
+        "id": "guihua648",
+        "workspace": "/home/node/.openclaw/workspace/guihua648",
+        "agentDir": "/home/node/.openclaw/agents/guihua648/agent"
+      },
+      {
+        "id": "guihua649",
+        "workspace": "/home/node/.openclaw/workspace/guihua649",
+        "agentDir": "/home/node/.openclaw/agents/guihua649/agent"
+      },
+      {
+        "id": "guihua650",
+        "workspace": "/home/node/.openclaw/workspace/guihua650",
+        "agentDir": "/home/node/.openclaw/agents/guihua650/agent"
+      },
+      {
+        "id": "guihua651",
+        "workspace": "/home/node/.openclaw/workspace/guihua651",
+        "agentDir": "/home/node/.openclaw/agents/guihua651/agent"
+      },
+      {
+        "id": "guihua652",
+        "workspace": "/home/node/.openclaw/workspace/guihua652",
+        "agentDir": "/home/node/.openclaw/agents/guihua652/agent"
+      },
+      {
+        "id": "guihua653",
+        "workspace": "/home/node/.openclaw/workspace/guihua653",
+        "agentDir": "/home/node/.openclaw/agents/guihua653/agent"
+      },
+      {
+        "id": "guihua654",
+        "workspace": "/home/node/.openclaw/workspace/guihua654",
+        "agentDir": "/home/node/.openclaw/agents/guihua654/agent"
+      },
+      {
+        "id": "guihua655",
+        "workspace": "/home/node/.openclaw/workspace/guihua655",
+        "agentDir": "/home/node/.openclaw/agents/guihua655/agent"
+      },
+      {
+        "id": "guihua656",
+        "workspace": "/home/node/.openclaw/workspace/guihua656",
+        "agentDir": "/home/node/.openclaw/agents/guihua656/agent"
+      },
+      {
+        "id": "guihua657",
+        "workspace": "/home/node/.openclaw/workspace/guihua657",
+        "agentDir": "/home/node/.openclaw/agents/guihua657/agent"
+      },
+      {
+        "id": "guihua658",
+        "workspace": "/home/node/.openclaw/workspace/guihua658",
+        "agentDir": "/home/node/.openclaw/agents/guihua658/agent"
+      },
+      {
+        "id": "guihua659",
+        "workspace": "/home/node/.openclaw/workspace/guihua659",
+        "agentDir": "/home/node/.openclaw/agents/guihua659/agent"
+      },
+      {
+        "id": "guihua660",
+        "workspace": "/home/node/.openclaw/workspace/guihua660",
+        "agentDir": "/home/node/.openclaw/agents/guihua660/agent"
+      },
+      {
+        "id": "guihua661",
+        "workspace": "/home/node/.openclaw/workspace/guihua661",
+        "agentDir": "/home/node/.openclaw/agents/guihua661/agent"
+      },
+      {
+        "id": "guihua662",
+        "workspace": "/home/node/.openclaw/workspace/guihua662",
+        "agentDir": "/home/node/.openclaw/agents/guihua662/agent"
+      },
+      {
+        "id": "guihua663",
+        "workspace": "/home/node/.openclaw/workspace/guihua663",
+        "agentDir": "/home/node/.openclaw/agents/guihua663/agent"
+      },
+      {
+        "id": "guihua664",
+        "workspace": "/home/node/.openclaw/workspace/guihua664",
+        "agentDir": "/home/node/.openclaw/agents/guihua664/agent"
+      },
+      {
+        "id": "guihua665",
+        "workspace": "/home/node/.openclaw/workspace/guihua665",
+        "agentDir": "/home/node/.openclaw/agents/guihua665/agent"
+      },
+      {
+        "id": "guihua666",
+        "workspace": "/home/node/.openclaw/workspace/guihua666",
+        "agentDir": "/home/node/.openclaw/agents/guihua666/agent"
+      },
+      {
+        "id": "guihua667",
+        "workspace": "/home/node/.openclaw/workspace/guihua667",
+        "agentDir": "/home/node/.openclaw/agents/guihua667/agent"
+      },
+      {
+        "id": "guihua668",
+        "workspace": "/home/node/.openclaw/workspace/guihua668",
+        "agentDir": "/home/node/.openclaw/agents/guihua668/agent"
+      },
+      {
+        "id": "guihua669",
+        "workspace": "/home/node/.openclaw/workspace/guihua669",
+        "agentDir": "/home/node/.openclaw/agents/guihua669/agent"
+      },
+      {
+        "id": "guihua670",
+        "workspace": "/home/node/.openclaw/workspace/guihua670",
+        "agentDir": "/home/node/.openclaw/agents/guihua670/agent"
+      },
+      {
+        "id": "guihua671",
+        "workspace": "/home/node/.openclaw/workspace/guihua671",
+        "agentDir": "/home/node/.openclaw/agents/guihua671/agent"
+      },
+      {
+        "id": "guihua672",
+        "workspace": "/home/node/.openclaw/workspace/guihua672",
+        "agentDir": "/home/node/.openclaw/agents/guihua672/agent"
+      },
+      {
+        "id": "guihua673",
+        "workspace": "/home/node/.openclaw/workspace/guihua673",
+        "agentDir": "/home/node/.openclaw/agents/guihua673/agent"
+      },
+      {
+        "id": "guihua674",
+        "workspace": "/home/node/.openclaw/workspace/guihua674",
+        "agentDir": "/home/node/.openclaw/agents/guihua674/agent"
+      },
+      {
+        "id": "guihua675",
+        "workspace": "/home/node/.openclaw/workspace/guihua675",
+        "agentDir": "/home/node/.openclaw/agents/guihua675/agent"
+      },
+      {
+        "id": "guihua676",
+        "workspace": "/home/node/.openclaw/workspace/guihua676",
+        "agentDir": "/home/node/.openclaw/agents/guihua676/agent"
+      },
+      {
+        "id": "guihua677",
+        "workspace": "/home/node/.openclaw/workspace/guihua677",
+        "agentDir": "/home/node/.openclaw/agents/guihua677/agent"
+      },
+      {
+        "id": "guihua678",
+        "workspace": "/home/node/.openclaw/workspace/guihua678",
+        "agentDir": "/home/node/.openclaw/agents/guihua678/agent"
+      },
+      {
+        "id": "guihua679",
+        "workspace": "/home/node/.openclaw/workspace/guihua679",
+        "agentDir": "/home/node/.openclaw/agents/guihua679/agent"
+      },
+      {
+        "id": "guihua680",
+        "workspace": "/home/node/.openclaw/workspace/guihua680",
+        "agentDir": "/home/node/.openclaw/agents/guihua680/agent"
+      },
+      {
+        "id": "guihua681",
+        "workspace": "/home/node/.openclaw/workspace/guihua681",
+        "agentDir": "/home/node/.openclaw/agents/guihua681/agent"
+      },
+      {
+        "id": "guihua682",
+        "workspace": "/home/node/.openclaw/workspace/guihua682",
+        "agentDir": "/home/node/.openclaw/agents/guihua682/agent"
+      },
+      {
+        "id": "guihua683",
+        "workspace": "/home/node/.openclaw/workspace/guihua683",
+        "agentDir": "/home/node/.openclaw/agents/guihua683/agent"
+      },
+      {
+        "id": "guihua684",
+        "workspace": "/home/node/.openclaw/workspace/guihua684",
+        "agentDir": "/home/node/.openclaw/agents/guihua684/agent"
+      },
+      {
+        "id": "guihua685",
+        "workspace": "/home/node/.openclaw/workspace/guihua685",
+        "agentDir": "/home/node/.openclaw/agents/guihua685/agent"
+      },
+      {
+        "id": "guihua686",
+        "workspace": "/home/node/.openclaw/workspace/guihua686",
+        "agentDir": "/home/node/.openclaw/agents/guihua686/agent"
+      },
+      {
+        "id": "guihua687",
+        "workspace": "/home/node/.openclaw/workspace/guihua687",
+        "agentDir": "/home/node/.openclaw/agents/guihua687/agent"
+      },
+      {
+        "id": "guihua688",
+        "workspace": "/home/node/.openclaw/workspace/guihua688",
+        "agentDir": "/home/node/.openclaw/agents/guihua688/agent"
+      },
+      {
+        "id": "guihua689",
+        "workspace": "/home/node/.openclaw/workspace/guihua689",
+        "agentDir": "/home/node/.openclaw/agents/guihua689/agent"
+      },
+      {
+        "id": "guihua690",
+        "workspace": "/home/node/.openclaw/workspace/guihua690",
+        "agentDir": "/home/node/.openclaw/agents/guihua690/agent"
+      },
+      {
+        "id": "guihua691",
+        "workspace": "/home/node/.openclaw/workspace/guihua691",
+        "agentDir": "/home/node/.openclaw/agents/guihua691/agent"
+      },
+      {
+        "id": "guihua692",
+        "workspace": "/home/node/.openclaw/workspace/guihua692",
+        "agentDir": "/home/node/.openclaw/agents/guihua692/agent"
+      },
+      {
+        "id": "guihua693",
+        "workspace": "/home/node/.openclaw/workspace/guihua693",
+        "agentDir": "/home/node/.openclaw/agents/guihua693/agent"
+      },
+      {
+        "id": "guihua694",
+        "workspace": "/home/node/.openclaw/workspace/guihua694",
+        "agentDir": "/home/node/.openclaw/agents/guihua694/agent"
+      },
+      {
+        "id": "guihua695",
+        "workspace": "/home/node/.openclaw/workspace/guihua695",
+        "agentDir": "/home/node/.openclaw/agents/guihua695/agent"
+      },
+      {
+        "id": "guihua696",
+        "workspace": "/home/node/.openclaw/workspace/guihua696",
+        "agentDir": "/home/node/.openclaw/agents/guihua696/agent"
+      },
+      {
+        "id": "guihua697",
+        "workspace": "/home/node/.openclaw/workspace/guihua697",
+        "agentDir": "/home/node/.openclaw/agents/guihua697/agent"
+      },
+      {
+        "id": "guihua698",
+        "workspace": "/home/node/.openclaw/workspace/guihua698",
+        "agentDir": "/home/node/.openclaw/agents/guihua698/agent"
+      },
+      {
+        "id": "guihua699",
+        "workspace": "/home/node/.openclaw/workspace/guihua699",
+        "agentDir": "/home/node/.openclaw/agents/guihua699/agent"
+      },
+      {
+        "id": "guihua700",
+        "workspace": "/home/node/.openclaw/workspace/guihua700",
+        "agentDir": "/home/node/.openclaw/agents/guihua700/agent"
+      },
+      {
+        "id": "guihua701",
+        "workspace": "/home/node/.openclaw/workspace/guihua701",
+        "agentDir": "/home/node/.openclaw/agents/guihua701/agent"
+      },
+      {
+        "id": "guihua702",
+        "workspace": "/home/node/.openclaw/workspace/guihua702",
+        "agentDir": "/home/node/.openclaw/agents/guihua702/agent"
+      },
+      {
+        "id": "guihua703",
+        "workspace": "/home/node/.openclaw/workspace/guihua703",
+        "agentDir": "/home/node/.openclaw/agents/guihua703/agent"
+      },
+      {
+        "id": "guihua704",
+        "workspace": "/home/node/.openclaw/workspace/guihua704",
+        "agentDir": "/home/node/.openclaw/agents/guihua704/agent"
+      },
+      {
+        "id": "guihua705",
+        "workspace": "/home/node/.openclaw/workspace/guihua705",
+        "agentDir": "/home/node/.openclaw/agents/guihua705/agent"
+      },
+      {
+        "id": "guihua706",
+        "workspace": "/home/node/.openclaw/workspace/guihua706",
+        "agentDir": "/home/node/.openclaw/agents/guihua706/agent"
+      },
+      {
+        "id": "guihua707",
+        "workspace": "/home/node/.openclaw/workspace/guihua707",
+        "agentDir": "/home/node/.openclaw/agents/guihua707/agent"
+      },
+      {
+        "id": "guihua708",
+        "workspace": "/home/node/.openclaw/workspace/guihua708",
+        "agentDir": "/home/node/.openclaw/agents/guihua708/agent"
+      },
+      {
+        "id": "guihua709",
+        "workspace": "/home/node/.openclaw/workspace/guihua709",
+        "agentDir": "/home/node/.openclaw/agents/guihua709/agent"
+      },
+      {
+        "id": "guihua710",
+        "workspace": "/home/node/.openclaw/workspace/guihua710",
+        "agentDir": "/home/node/.openclaw/agents/guihua710/agent"
+      },
+      {
+        "id": "guihua711",
+        "workspace": "/home/node/.openclaw/workspace/guihua711",
+        "agentDir": "/home/node/.openclaw/agents/guihua711/agent"
+      },
+      {
+        "id": "guihua712",
+        "workspace": "/home/node/.openclaw/workspace/guihua712",
+        "agentDir": "/home/node/.openclaw/agents/guihua712/agent"
+      },
+      {
+        "id": "guihua713",
+        "workspace": "/home/node/.openclaw/workspace/guihua713",
+        "agentDir": "/home/node/.openclaw/agents/guihua713/agent"
+      },
+      {
+        "id": "guihua714",
+        "workspace": "/home/node/.openclaw/workspace/guihua714",
+        "agentDir": "/home/node/.openclaw/agents/guihua714/agent"
+      },
+      {
+        "id": "guihua715",
+        "workspace": "/home/node/.openclaw/workspace/guihua715",
+        "agentDir": "/home/node/.openclaw/agents/guihua715/agent"
+      },
+      {
+        "id": "guihua716",
+        "workspace": "/home/node/.openclaw/workspace/guihua716",
+        "agentDir": "/home/node/.openclaw/agents/guihua716/agent"
+      },
+      {
+        "id": "guihua717",
+        "workspace": "/home/node/.openclaw/workspace/guihua717",
+        "agentDir": "/home/node/.openclaw/agents/guihua717/agent"
+      },
+      {
+        "id": "guihua718",
+        "workspace": "/home/node/.openclaw/workspace/guihua718",
+        "agentDir": "/home/node/.openclaw/agents/guihua718/agent"
+      },
+      {
+        "id": "guihua719",
+        "workspace": "/home/node/.openclaw/workspace/guihua719",
+        "agentDir": "/home/node/.openclaw/agents/guihua719/agent"
+      },
+      {
+        "id": "guihua720",
+        "workspace": "/home/node/.openclaw/workspace/guihua720",
+        "agentDir": "/home/node/.openclaw/agents/guihua720/agent"
+      },
+      {
+        "id": "guihua721",
+        "workspace": "/home/node/.openclaw/workspace/guihua721",
+        "agentDir": "/home/node/.openclaw/agents/guihua721/agent"
+      },
+      {
+        "id": "guihua722",
+        "workspace": "/home/node/.openclaw/workspace/guihua722",
+        "agentDir": "/home/node/.openclaw/agents/guihua722/agent"
+      },
+      {
+        "id": "guihua723",
+        "workspace": "/home/node/.openclaw/workspace/guihua723",
+        "agentDir": "/home/node/.openclaw/agents/guihua723/agent"
+      },
+      {
+        "id": "guihua724",
+        "workspace": "/home/node/.openclaw/workspace/guihua724",
+        "agentDir": "/home/node/.openclaw/agents/guihua724/agent"
+      },
+      {
+        "id": "guihua725",
+        "workspace": "/home/node/.openclaw/workspace/guihua725",
+        "agentDir": "/home/node/.openclaw/agents/guihua725/agent"
+      },
+      {
+        "id": "guihua726",
+        "workspace": "/home/node/.openclaw/workspace/guihua726",
+        "agentDir": "/home/node/.openclaw/agents/guihua726/agent"
+      },
+      {
+        "id": "guihua727",
+        "workspace": "/home/node/.openclaw/workspace/guihua727",
+        "agentDir": "/home/node/.openclaw/agents/guihua727/agent"
+      },
+      {
+        "id": "guihua728",
+        "workspace": "/home/node/.openclaw/workspace/guihua728",
+        "agentDir": "/home/node/.openclaw/agents/guihua728/agent"
+      },
+      {
+        "id": "guihua729",
+        "workspace": "/home/node/.openclaw/workspace/guihua729",
+        "agentDir": "/home/node/.openclaw/agents/guihua729/agent"
+      },
+      {
+        "id": "guihua730",
+        "workspace": "/home/node/.openclaw/workspace/guihua730",
+        "agentDir": "/home/node/.openclaw/agents/guihua730/agent"
+      },
+      {
+        "id": "guihua731",
+        "workspace": "/home/node/.openclaw/workspace/guihua731",
+        "agentDir": "/home/node/.openclaw/agents/guihua731/agent"
+      },
+      {
+        "id": "guihua732",
+        "workspace": "/home/node/.openclaw/workspace/guihua732",
+        "agentDir": "/home/node/.openclaw/agents/guihua732/agent"
+      },
+      {
+        "id": "guihua733",
+        "workspace": "/home/node/.openclaw/workspace/guihua733",
+        "agentDir": "/home/node/.openclaw/agents/guihua733/agent"
+      },
+      {
+        "id": "guihua734",
+        "workspace": "/home/node/.openclaw/workspace/guihua734",
+        "agentDir": "/home/node/.openclaw/agents/guihua734/agent"
+      },
+      {
+        "id": "guihua735",
+        "workspace": "/home/node/.openclaw/workspace/guihua735",
+        "agentDir": "/home/node/.openclaw/agents/guihua735/agent"
+      },
+      {
+        "id": "guihua736",
+        "workspace": "/home/node/.openclaw/workspace/guihua736",
+        "agentDir": "/home/node/.openclaw/agents/guihua736/agent"
+      },
+      {
+        "id": "guihua737",
+        "workspace": "/home/node/.openclaw/workspace/guihua737",
+        "agentDir": "/home/node/.openclaw/agents/guihua737/agent"
+      },
+      {
+        "id": "guihua738",
+        "workspace": "/home/node/.openclaw/workspace/guihua738",
+        "agentDir": "/home/node/.openclaw/agents/guihua738/agent"
+      },
+      {
+        "id": "guihua739",
+        "workspace": "/home/node/.openclaw/workspace/guihua739",
+        "agentDir": "/home/node/.openclaw/agents/guihua739/agent"
+      },
+      {
+        "id": "guihua740",
+        "workspace": "/home/node/.openclaw/workspace/guihua740",
+        "agentDir": "/home/node/.openclaw/agents/guihua740/agent"
+      },
+      {
+        "id": "guihua741",
+        "workspace": "/home/node/.openclaw/workspace/guihua741",
+        "agentDir": "/home/node/.openclaw/agents/guihua741/agent"
+      },
+      {
+        "id": "guihua742",
+        "workspace": "/home/node/.openclaw/workspace/guihua742",
+        "agentDir": "/home/node/.openclaw/agents/guihua742/agent"
+      },
+      {
+        "id": "guihua743",
+        "workspace": "/home/node/.openclaw/workspace/guihua743",
+        "agentDir": "/home/node/.openclaw/agents/guihua743/agent"
+      },
+      {
+        "id": "guihua744",
+        "workspace": "/home/node/.openclaw/workspace/guihua744",
+        "agentDir": "/home/node/.openclaw/agents/guihua744/agent"
+      },
+      {
+        "id": "guihua745",
+        "workspace": "/home/node/.openclaw/workspace/guihua745",
+        "agentDir": "/home/node/.openclaw/agents/guihua745/agent"
+      },
+      {
+        "id": "guihua746",
+        "workspace": "/home/node/.openclaw/workspace/guihua746",
+        "agentDir": "/home/node/.openclaw/agents/guihua746/agent"
+      },
+      {
+        "id": "guihua747",
+        "workspace": "/home/node/.openclaw/workspace/guihua747",
+        "agentDir": "/home/node/.openclaw/agents/guihua747/agent"
+      },
+      {
+        "id": "guihua748",
+        "workspace": "/home/node/.openclaw/workspace/guihua748",
+        "agentDir": "/home/node/.openclaw/agents/guihua748/agent"
+      },
+      {
+        "id": "guihua749",
+        "workspace": "/home/node/.openclaw/workspace/guihua749",
+        "agentDir": "/home/node/.openclaw/agents/guihua749/agent"
+      },
+      {
+        "id": "guihua750",
+        "workspace": "/home/node/.openclaw/workspace/guihua750",
+        "agentDir": "/home/node/.openclaw/agents/guihua750/agent"
+      }
+    ]
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "volcengine": {
+        "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+        "apiKey": {
+          "source": "env",
+          "provider": "default",
+          "id": "VOLCANO_ENGINE_API_KEY"
+        },
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "doubao-seed-1-8-251228",
+            "name": "doubao-seed-1-8-251228",
+            "reasoning": true,
+            "contextWindow": 1000000,
+            "maxTokens": 32768
+          }
+        ]
+      },
+      "qwen": {
+        "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "apiKey": {
+          "source": "env",
+          "provider": "default",
+          "id": "QWEN_API_KEY"
+        },
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "qwen3.6-plus",
+            "name": "qwen3.6-plus",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 1000000,
+            "maxTokens": 65536
+          },
+          {
+            "id": "qwen3.8-max",
+            "name": "qwen3.8-max",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 1000000,
+            "maxTokens": 65536
+          },
+          {
+            "id": "qwen4-max",
+            "name": "qwen4-max",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 1000000,
+            "maxTokens": 262144
+          },
+          {
+            "id": "deepseek-v4.1-flash-1017",
+            "name": "deepseek-v4.1-flash-1017",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0.0,
+              "output": 0.0,
+              "cacheRead": 0.0,
+              "cacheWrite": 0.0
+            },
+            "contextWindow": 1000000,
+            "maxTokens": 65536
+          }
+        ]
+      },
+      "custom-api-deepseek-com": {
+        "baseUrl": "https://api.deepseek.com/v1",
+        "api": "openai-completions",
+        "apiKey": {
+          "source": "env",
+          "provider": "default",
+          "id": "DEEPSEEK_API_KEY"
+        },
+        "models": [
+          {
+            "id": "deepseek-v4-flash",
+            "name": "deepseek-v4-flash",
+            "contextWindow": 1000000,
+            "maxTokens": 32768,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "reasoning": true
+          },
+          {
+            "id": "deepseek-flash",
+            "name": "deepseek-flash",
+            "contextWindow": 1000000,
+            "maxTokens": 32768,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0.0,
+              "output": 0.0,
+              "cacheRead": 0.0,
+              "cacheWrite": 0.0
+            },
+            "reasoning": true
+          }
+        ]
+      }
+    }
+  },
+  "auth": {
+    "profiles": {
+      "volcengine:default": {
+        "provider": "volcengine",
+        "mode": "api_key"
+      },
+      "qwen:default": {
+        "provider": "qwen",
+        "mode": "api_key"
+      }
+    }
+  },
+  "tools": {
+    "profile": "coding",
+    "deny": [
+      "code_execution",
+      "cron",
+      "image_generate",
+      "music_generate",
+      "video_generate",
+      "image",
+      "web_search",
+      "apply_patch",
+      "x_search",
+      "subagents",
+      "sessions_yield",
+      "session_status",
+      "sessions_spawn",
+      "sessions_send",
+      "update_plan",
+      "web_fetch",
+      "create_goal",
+      "skill_workshop",
+      "get_goal",
+      "update_goal"
+    ]
+  },
+  "hooks": {
+    "internal": {
+      "enabled": true,
+      "entries": {
+        "session-memory": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "plugins": {
+    "bundledDiscovery": "compat",
+    "allow": [
+      "history-tool-result-pruner",
+      "session-memory-flush",
+      "simple-tool-call-limit",
+      "tool-guard-plugin",
+      "qwen"
+    ],
+    "load": {
+      "paths": [
+        "/app/custom-plugins/history-tool-result-pruner-plugin/index.ts",
+        "/app/custom-plugins/session-memory-flush/index.js",
+        "/app/custom-plugins/simple-tool-call-limit/index.js",
+        "/app/custom-plugins/tool-guard-plugin/index.ts",
+        "/app/custom-plugins/qwen"
+      ]
+    },
+    "slots": {
+      "contextEngine": "history-tool-result-pruner"
+    },
+    "entries": {
+      "memory-core": {
+        "config": {}
+      },
+      "tool-guard-plugin": {
+        "enabled": true,
+        "config": {
+          "allowedExecCommands": [
+            "node"
+          ],
+          "allowedReadPaths": [
+            "/opt/openclaw/skills/**/*.md",
+            "~/.openclaw/workspace/<agentId>/*.md",
+            "~/.openclaw/skills/**/*.md",
+            "/home/node/.openclaw/workspace/<agentId>/*.md",
+            "/home/node/.openclaw/skills/**/*.md"
+          ],
+          "allowedWritePaths": [
+            "~/.openclaw/workspace/<agentId>/USER.md",
+            "~/.openclaw/workspace/<agentId>/MEMORY.md",
+            "~/.openclaw/workspace/<agentId>/memory/*.md",
+            "/home/node/.openclaw/workspace/<agentId>/USER.md",
+            "/home/node/.openclaw/workspace/<agentId>/MEMORY.md",
+            "/home/node/.openclaw/workspace/<agentId>/memory/*.md"
+          ]
+        }
+      },
+      "simple-tool-call-limit": {
+        "enabled": true
+      },
+      "session-memory-flush": {
+        "enabled": true
+      },
+      "history-tool-result-pruner": {
+        "enabled": true,
+        "config": {
+          "enabled": true,
+          "minChars": 1,
+          "headChars": 0,
+          "tailChars": 0,
+          "marker": "",
+          "logPruned": true
+        }
+      }
+    }
+  },
+  "skills": {
+    "entries": {
+      "node-connect": {
+        "enabled": false
+      },
+      "taskflow": {
+        "enabled": false
+      },
+      "skill-creator": {
+        "enabled": false
+      },
+      "taskflow-inbox-triage": {
+        "enabled": false
+      },
+      "weather": {
+        "enabled": false
+      },
+      "1password": {
+        "enabled": false
+      },
+      "blogwatcher": {
+        "enabled": false
+      },
+      "blucli": {
+        "enabled": false
+      },
+      "camsnap": {
+        "enabled": false
+      },
+      "clawhub": {
+        "enabled": false
+      },
+      "coding-agent": {
+        "enabled": false
+      },
+      "discord": {
+        "enabled": false
+      },
+      "eightctl": {
+        "enabled": false
+      },
+      "gemini": {
+        "enabled": false
+      },
+      "gh-issues": {
+        "enabled": false
+      },
+      "gifgrep": {
+        "enabled": false
+      },
+      "github": {
+        "enabled": false
+      },
+      "gog": {
+        "enabled": false
+      },
+      "goplaces": {
+        "enabled": false
+      },
+      "himalaya": {
+        "enabled": false
+      },
+      "mcporter": {
+        "enabled": false
+      },
+      "nano-pdf": {
+        "enabled": false
+      },
+      "obsidian": {
+        "enabled": false
+      },
+      "openai-whisper": {
+        "enabled": false
+      },
+      "openai-whisper-api": {
+        "enabled": false
+      },
+      "openhue": {
+        "enabled": false
+      },
+      "oracle": {
+        "enabled": false
+      },
+      "ordercli": {
+        "enabled": false
+      },
+      "sag": {
+        "enabled": false
+      },
+      "session-logs": {
+        "enabled": false
+      },
+      "sherpa-onnx-tts": {
+        "enabled": false
+      },
+      "slack": {
+        "enabled": false
+      },
+      "songsee": {
+        "enabled": false
+      },
+      "sonoscli": {
+        "enabled": false
+      },
+      "spotify-player": {
+        "enabled": false
+      },
+      "summarize": {
+        "enabled": false
+      },
+      "tmux": {
+        "enabled": false
+      },
+      "trello": {
+        "enabled": false
+      },
+      "video-frames": {
+        "enabled": false
+      },
+      "voice-call": {
+        "enabled": false
+      },
+      "wacli": {
+        "enabled": false
+      },
+      "xurl": {
+        "enabled": false
+      },
+      "apple-reminders": {
+        "enabled": false
+      },
+      "apple-notes": {
+        "enabled": false
+      },
+      "bear-notes": {
+        "enabled": false
+      },
+      "canvas": {
+        "enabled": false
+      },
+      "diagram-maker": {
+        "enabled": false
+      },
+      "imsg": {
+        "enabled": false
+      },
+      "meme-maker": {
+        "enabled": false
+      },
+      "model-usage": {
+        "enabled": false
+      },
+      "notion": {
+        "enabled": false
+      },
+      "node-inspect-debugger": {
+        "enabled": false
+      },
+      "peekaboo": {
+        "enabled": false
+      },
+      "python-debugpy": {
+        "enabled": false
+      },
+      "spike": {
+        "enabled": false
+      },
+      "things-mac": {
+        "enabled": false
+      },
+      "healthcheck": {
+        "enabled": false
+      }
+    },
+    "load": {
+      "extraDirs": [
+        "/opt/openclaw/skills"
+      ]
+    }
+  },
+  "logging": {
+    "level": "info",
+    "file": "/tmp/openclaw/openclaw.log",
+    "consoleLevel": "info",
+    "consoleStyle": "pretty",
+    "redactSensitive": "tools",
+    "redactPatterns": [
+      "\\bTOKEN\\b\\s*[=:]\\s*([\"']?)([^\\s\"']+)\\1"
+    ]
+  }
+}

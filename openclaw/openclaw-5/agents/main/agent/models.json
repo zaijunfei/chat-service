@@ -1,0 +1,70 @@
+{
+  "providers": {
+    "volcengine": {
+      "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+      "apiKey": "VOLCANO_ENGINE_API_KEY",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "doubao-seed-1-8-251228",
+          "name": "doubao-seed-1-8-251228",
+          "reasoning": true,
+          "contextWindow": 1000000,
+          "maxTokens": 32768,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "api": "openai-completions"
+        }
+      ]
+    },
+    "custom-api-deepseek-com": {
+      "baseUrl": "https://api.deepseek.com/v1",
+      "apiKey": "DEEPSEEK_API_KEY",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "deepseek-v4-flash",
+          "name": "deepseek-v4-flash",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1000000,
+          "maxTokens": 32768,
+          "api": "openai-completions"
+        },
+        {
+          "id": "deepseek-flash",
+          "name": "deepseek-flash",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1000000,
+          "maxTokens": 32768,
+          "api": "openai-completions"
+        }
+      ]
+    }
+  }
+}

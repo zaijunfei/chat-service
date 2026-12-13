@@ -1,0 +1,37 @@
+{
+  "entries": {
+    "/home/node/.openclaw/openclaw.json": {
+      "lastKnownGood": {
+        "hash": "e399aeee4a9e8d76d36a80233a8e620a19b28037d56f8d7698d93a7383b421e6",
+        "bytes": 37994,
+        "mtimeMs": 1796898456733.9302,
+        "ctimeMs": 1796898456757.931,
+        "dev": "64771",
+        "ino": "139867",
+        "mode": 33152,
+        "nlink": 1,
+        "uid": 1000,
+        "gid": 1000,
+        "hasMeta": false,
+        "gatewayMode": "local",
+        "observedAt": "2026-12-10T10:27:50.397Z"
+      },
+      "lastObservedSuspiciousSignature": null,
+      "lastPromotedGood": {
+        "hash": "e399aeee4a9e8d76d36a80233a8e620a19b28037d56f8d7698d93a7383b421e6",
+        "bytes": 37994,
+        "mtimeMs": 1796898456733.9302,
+        "ctimeMs": 1796898456757.931,
+        "dev": "64771",
+        "ino": "139867",
+        "mode": 33152,
+        "nlink": 1,
+        "uid": 1000,
+        "gid": 1000,
+        "hasMeta": false,
+        "gatewayMode": "local",
+        "observedAt": "2026-12-10T10:27:50.397Z"
+      }
+    }
+  }
+}

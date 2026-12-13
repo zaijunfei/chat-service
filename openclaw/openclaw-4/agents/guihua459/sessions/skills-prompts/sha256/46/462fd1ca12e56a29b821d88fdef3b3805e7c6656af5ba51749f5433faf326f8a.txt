@@ -1,0 +1,21 @@
+
+
+The following skills provide specialized instructions for specific tasks.
+Use the read tool to load a skill's file when the task matches its description.
+If a skill's <version> differs from a previous turn, re-read its SKILL.md before using it.
+When a skill file references a relative path, resolve it against the skill directory (parent of SKILL.md / dirname of the path) and use that absolute path in tool commands.
+
+<available_skills>
+  <skill>
+    <name>college-data-query</name>
+    <description>用户查询 2026 年及以前某院校某专业的具体考研历史数据，由 LLM 根据用户问题自主判断最相关的接口（可组合调用）。</description>
+    <location>/opt/openclaw/skills/college-data-query/SKILL.md</location>
+    <version>sha256:68259e9eff52dd75</version>
+  </skill>
+  <skill>
+    <name>volc-search</name>
+    <description>当需进行联网搜索时触发此技能。</description>
+    <location>/opt/openclaw/skills/volc-search/SKILL.md</location>
+    <version>sha256:ca67b11508d2bacd</version>
+  </skill>
+</available_skills>

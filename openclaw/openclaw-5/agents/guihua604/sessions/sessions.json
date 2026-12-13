@@ -1,0 +1,3997 @@
+{
+  "agent:guihua604:openresponses-user:user_540_c6c12171-4eb4-421a-a89a-32f091b012dd": {
+    "sessionId": "a990deba-3365-4392-a611-36c6e1c19d86",
+    "updatedAt": 1788520550825,
+    "sessionStartedAt": 1788520541701,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1788517293122,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1788520550812,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/a990deba-3365-4392-a611-36c6e1c19d86.jsonl",
+    "status": "done",
+    "startedAt": 1788520542469,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-v4-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1788520543288,
+      "sessionId": "a990deba-3365-4392-a611-36c6e1c19d86",
+      "sessionKey": "agent:guihua604:openresponses-user:user_540_c6c12171-4eb4-421a-a89a-32f091b012dd",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-v4-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13563,
+        "hash": "7578f56e59559b8edaa26aaeeb537039a2257bb0a69a43a92dbfcd4592163c33",
+        "projectContextChars": 4187,
+        "nonProjectContextChars": 9376
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 265,
+          "injectedChars": 265,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 16,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1788520543602,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-v4-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 5992,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 974008,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 0,
+      "unwindowedMessageCount": 0,
+      "sessionId": "a990deba-3365-4392-a611-36c6e1c19d86"
+    },
+    "inputTokens": 5545,
+    "outputTokens": 783,
+    "totalTokens": 6825,
+    "totalTokensFresh": true,
+    "cacheRead": 1280,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1788520550824,
+    "runtimeMs": 8355
+  },
+  "agent:guihua604:openresponses-user:user_594_342e632c-fa4c-49ab-af3d-e79a738cde5d": {
+    "sessionId": "4b76cca4-639a-48d5-a2b6-e359a2173349",
+    "updatedAt": 1788750205306,
+    "sessionStartedAt": 1788750199409,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1788517293122,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1788750205291,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/4b76cca4-639a-48d5-a2b6-e359a2173349.jsonl",
+    "status": "done",
+    "startedAt": 1788750199569,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-v4-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1788750200462,
+      "sessionId": "4b76cca4-639a-48d5-a2b6-e359a2173349",
+      "sessionKey": "agent:guihua604:openresponses-user:user_594_342e632c-fa4c-49ab-af3d-e79a738cde5d",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-v4-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13563,
+        "hash": "c431f2817c93da2870ffadb7e81b583250552860170a3dea70c339e1573baa8c",
+        "projectContextChars": 4187,
+        "nonProjectContextChars": 9376
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 265,
+          "injectedChars": 265,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 16,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1788750200772,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-v4-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 5992,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 974008,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 0,
+      "unwindowedMessageCount": 0,
+      "sessionId": "4b76cca4-639a-48d5-a2b6-e359a2173349"
+    },
+    "inputTokens": 5548,
+    "outputTokens": 357,
+    "totalTokens": 6828,
+    "totalTokensFresh": true,
+    "cacheRead": 1280,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1788750205305,
+    "runtimeMs": 5736
+  },
+  "agent:guihua604:openresponses-user:user_6_0f189d46-fc24-4736-978d-225f49d1f52c": {
+    "sessionId": "c0273ec4-4107-41d3-a87f-5b6d5084a94f",
+    "updatedAt": 1788760032202,
+    "sessionStartedAt": 1788758461369,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1788517293122,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1788760032186,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/c0273ec4-4107-41d3-a87f-5b6d5084a94f.jsonl",
+    "status": "done",
+    "startedAt": 1788760001078,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-v4-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1788760001501,
+      "sessionId": "c0273ec4-4107-41d3-a87f-5b6d5084a94f",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_0f189d46-fc24-4736-978d-225f49d1f52c",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-v4-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13597,
+        "hash": "50e658db8a25c21f148210b5cd97291d67c93f7081c4c2ac07d8b4075f32832b",
+        "projectContextChars": 4223,
+        "nonProjectContextChars": 9374
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 301,
+          "injectedChars": 301,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 20,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1788760001803,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-v4-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 6172,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 973828,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 2,
+      "unwindowedMessageCount": 2,
+      "sessionId": "c0273ec4-4107-41d3-a87f-5b6d5084a94f"
+    },
+    "inputTokens": 5558,
+    "outputTokens": 2695,
+    "totalTokens": 13255,
+    "totalTokensFresh": true,
+    "cacheRead": 23808,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1788760032201,
+    "runtimeMs": 31123
+  },
+  "agent:guihua604:openresponses-user:user_6_3df55cb0-11a7-411e-9255-1f3967d9ebbd": {
+    "sessionId": "65caacb6-778e-4526-b389-4aab00fc66c7",
+    "updatedAt": 1789096792635,
+    "sessionStartedAt": 1788836372596,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1788844219615,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1789096792619,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/65caacb6-778e-4526-b389-4aab00fc66c7.jsonl",
+    "status": "done",
+    "startedAt": 1789096763048,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1789096763397,
+      "sessionId": "65caacb6-778e-4526-b389-4aab00fc66c7",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_3df55cb0-11a7-411e-9255-1f3967d9ebbd",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13588,
+        "hash": "f940239b6911ed03fb0e00edf98d41c59ea1f17db4e1cad98ca27f5eb03dd9f4",
+        "projectContextChars": 4223,
+        "nonProjectContextChars": 9365
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 301,
+          "injectedChars": 301,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 17,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1789096763656,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 6021,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 973979,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 0,
+      "unwindowedMessageCount": 0,
+      "sessionId": "65caacb6-778e-4526-b389-4aab00fc66c7"
+    },
+    "inputTokens": 5537,
+    "outputTokens": 5012,
+    "totalTokens": 12521,
+    "totalTokensFresh": true,
+    "cacheRead": 22912,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1789096792634,
+    "runtimeMs": 29586
+  },
+  "agent:guihua604:openresponses-user:user_6_a506e87c-4ae9-4aee-b3e2-1b5a3e7460ea": {
+    "sessionId": "476c5245-0e25-419e-8ae6-2ecbeb3321c8",
+    "updatedAt": 1789104843599,
+    "sessionStartedAt": 1789096905499,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1788844219615,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1789104843555,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/476c5245-0e25-419e-8ae6-2ecbeb3321c8.jsonl",
+    "status": "done",
+    "startedAt": 1789104820726,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1789104821135,
+      "sessionId": "476c5245-0e25-419e-8ae6-2ecbeb3321c8",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_a506e87c-4ae9-4aee-b3e2-1b5a3e7460ea",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13610,
+        "hash": "46da3aa9ee6e810996fddbd5dd8721920f88361edb9a1a1213c2cb5fc7d6639e",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9365
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 21,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1789104821574,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 29564,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 950436,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 86,
+      "unwindowedMessageCount": 86,
+      "sessionId": "476c5245-0e25-419e-8ae6-2ecbeb3321c8"
+    },
+    "inputTokens": 16648,
+    "outputTokens": 3832,
+    "totalTokens": 39700,
+    "totalTokensFresh": true,
+    "cacheRead": 79360,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1789104843597,
+    "runtimeMs": 22871
+  },
+  "agent:guihua604:openresponses-user:user_6_5e4214ab-8310-4e3f-9409-92f248a61f17": {
+    "sessionId": "52f8f02d-1b4f-4f07-b77f-187292d8d22f",
+    "updatedAt": 1792149871369,
+    "sessionStartedAt": 1792149828806,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1788844219615,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1792149871348,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/52f8f02d-1b4f-4f07-b77f-187292d8d22f.jsonl",
+    "status": "done",
+    "startedAt": 1792149828918,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1792149829515,
+      "sessionId": "52f8f02d-1b4f-4f07-b77f-187292d8d22f",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_5e4214ab-8310-4e3f-9409-92f248a61f17",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13610,
+        "hash": "10753f230afc81b8643db49c911cdfe89bcbf2d651f7d943cd34676c27476421",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9365
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 6,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1792149830343,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 6022,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 973978,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 0,
+      "unwindowedMessageCount": 0,
+      "sessionId": "52f8f02d-1b4f-4f07-b77f-187292d8d22f"
+    },
+    "inputTokens": 6515,
+    "outputTokens": 8373,
+    "totalTokens": 7539,
+    "totalTokensFresh": true,
+    "cacheRead": 1024,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1792149871367,
+    "runtimeMs": 42449
+  },
+  "agent:guihua604:openresponses-user:user_6_345f0405-238a-4906-a59d-202cd3f65963": {
+    "sessionId": "2e8850ec-283a-4c6e-8e62-0bca5321485b",
+    "updatedAt": 1795430281273,
+    "sessionStartedAt": 1795430278518,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1788844219615,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1795430281254,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/2e8850ec-283a-4c6e-8e62-0bca5321485b.jsonl",
+    "status": "done",
+    "startedAt": 1795430278628,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1795430279020,
+      "sessionId": "2e8850ec-283a-4c6e-8e62-0bca5321485b",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_345f0405-238a-4906-a59d-202cd3f65963",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13610,
+        "hash": "96c141d46eb5b214043df9be48a457f14b8543203a53c37a94ca5b44819d5cb5",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9365
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 2,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1795430279285,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 6017,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 973983,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 0,
+      "unwindowedMessageCount": 0,
+      "sessionId": "2e8850ec-283a-4c6e-8e62-0bca5321485b"
+    },
+    "inputTokens": 5755,
+    "outputTokens": 111,
+    "totalTokens": 6779,
+    "totalTokensFresh": true,
+    "cacheRead": 1024,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1795430281271,
+    "runtimeMs": 2643
+  },
+  "agent:guihua604:openresponses-user:user_6_4a07aa4b-0be7-4d8e-99ac-8025b3ac46f7": {
+    "sessionId": "1c590b5e-471f-4c93-b7f1-20815bca9d19",
+    "updatedAt": 1795430379918,
+    "sessionStartedAt": 1795430377625,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1788844219615,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1795430379895,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/1c590b5e-471f-4c93-b7f1-20815bca9d19.jsonl",
+    "status": "done",
+    "startedAt": 1795430377726,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1795430378080,
+      "sessionId": "1c590b5e-471f-4c93-b7f1-20815bca9d19",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_4a07aa4b-0be7-4d8e-99ac-8025b3ac46f7",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13610,
+        "hash": "9fab35868c708a7ff3914cb46e1d5d8f8682417f1e46fb8c39ccb00227698551",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9365
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 7,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1795430378336,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 6023,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 973977,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 0,
+      "unwindowedMessageCount": 0,
+      "sessionId": "1c590b5e-471f-4c93-b7f1-20815bca9d19"
+    },
+    "inputTokens": 2692,
+    "outputTokens": 46,
+    "totalTokens": 6788,
+    "totalTokensFresh": true,
+    "cacheRead": 4096,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1795430379916,
+    "runtimeMs": 2190
+  },
+  "agent:guihua604:openresponses-user:user_6_89019d90-ba5d-4b14-815d-e54b6145f58f": {
+    "sessionId": "59fbac8e-db29-4061-b14e-a9320df1eac9",
+    "updatedAt": 1795515987922,
+    "sessionStartedAt": 1795515090770,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1788844219615,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1795515987903,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/59fbac8e-db29-4061-b14e-a9320df1eac9.jsonl",
+    "status": "done",
+    "startedAt": 1795515966354,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1795515966705,
+      "sessionId": "59fbac8e-db29-4061-b14e-a9320df1eac9",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_89019d90-ba5d-4b14-815d-e54b6145f58f",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13610,
+        "hash": "5589355f6e624b066895fbe39744561da0048eaa27b7e0c29e8f41576822aa12",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9365
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 7,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1795515966971,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 6310,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 973690,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 2,
+      "unwindowedMessageCount": 2,
+      "sessionId": "59fbac8e-db29-4061-b14e-a9320df1eac9"
+    },
+    "inputTokens": 9539,
+    "outputTokens": 2929,
+    "totalTokens": 17375,
+    "totalTokensFresh": true,
+    "cacheRead": 53504,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1795515987920,
+    "runtimeMs": 21566
+  },
+  "agent:guihua604:openresponses-user:user_6_e7a50e95-4faf-4df6-9b67-5996d8983580": {
+    "sessionId": "0e7795a2-fd1f-4f1d-9bfa-49cd17ef818c",
+    "updatedAt": 1795774896492,
+    "sessionStartedAt": 1795767445310,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1795769119090,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1795774896468,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/0e7795a2-fd1f-4f1d-9bfa-49cd17ef818c.jsonl",
+    "status": "done",
+    "startedAt": 1795774873012,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "qwen",
+    "model": "qwen3.6-plus",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1795774873229,
+      "sessionId": "0e7795a2-fd1f-4f1d-9bfa-49cd17ef818c",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_e7a50e95-4faf-4df6-9b67-5996d8983580",
+      "provider": "qwen",
+      "model": "qwen3.6-plus",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13547,
+        "hash": "7b37fd3f9f7df89d8dace9dcc782246969a569f3aaea692afc99574719900efd",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9302
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 15,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1795774873469,
+      "provider": "qwen",
+      "model": "qwen3.6-plus",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 8828,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 971172,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 14,
+      "unwindowedMessageCount": 14,
+      "sessionId": "0e7795a2-fd1f-4f1d-9bfa-49cd17ef818c"
+    },
+    "inputTokens": 53244,
+    "outputTokens": 956,
+    "totalTokens": 12005,
+    "totalTokensFresh": true,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1795774896489,
+    "runtimeMs": 23477
+  },
+  "agent:guihua604:openresponses-user:user_6_42ea10d8-510f-4f4c-afb9-9d86575fd0be": {
+    "sessionId": "2b54cc86-3799-4a53-ad27-e36a0ac388be",
+    "updatedAt": 1796200634570,
+    "sessionStartedAt": 1796197518998,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1795769119090,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1796200634554,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/2b54cc86-3799-4a53-ad27-e36a0ac388be.jsonl",
+    "status": "done",
+    "startedAt": 1796200616367,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1796200616753,
+      "sessionId": "2b54cc86-3799-4a53-ad27-e36a0ac388be",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_42ea10d8-510f-4f4c-afb9-9d86575fd0be",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13610,
+        "hash": "6743cbb055f212b0134743d8bf40f49d9765549bc14d2cdb51d43be3a775732b",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9365
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 7,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1796200617105,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 13174,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 966826,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 25,
+      "unwindowedMessageCount": 25,
+      "sessionId": "2b54cc86-3799-4a53-ad27-e36a0ac388be"
+    },
+    "inputTokens": 3802,
+    "outputTokens": 1937,
+    "totalTokens": 13824,
+    "totalTokensFresh": true,
+    "cacheRead": 22016,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1796200634568,
+    "runtimeMs": 18201
+  },
+  "agent:guihua604:openresponses-user:user_6_172682cb-a0b7-4e83-bd91-b3febc197726": {
+    "sessionId": "e7923192-fcb3-4896-a725-39183fd64b14",
+    "updatedAt": 1796289968449,
+    "sessionStartedAt": 1796289907346,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1795769119090,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1796289968433,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/e7923192-fcb3-4896-a725-39183fd64b14.jsonl",
+    "status": "done",
+    "startedAt": 1796289958643,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1796289958978,
+      "sessionId": "e7923192-fcb3-4896-a725-39183fd64b14",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_172682cb-a0b7-4e83-bd91-b3febc197726",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13610,
+        "hash": "692f9ea35bd7b66f6a915b2b27bc2931fd0235ec886f1b5fa22a62685899cf62",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9365
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 16,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1796289959235,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 6395,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 973605,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 2,
+      "unwindowedMessageCount": 2,
+      "sessionId": "e7923192-fcb3-4896-a725-39183fd64b14"
+    },
+    "inputTokens": 2717,
+    "outputTokens": 1171,
+    "totalTokens": 9677,
+    "totalTokensFresh": true,
+    "cacheRead": 22912,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1796289968447,
+    "runtimeMs": 9804
+  },
+  "agent:guihua604:openresponses-user:user_6_1fd121c2-1718-4e2f-b86f-93f6a69904e7": {
+    "sessionId": "43772008-87a8-4da0-aa7b-f958a9a5772b",
+    "updatedAt": 1796291441204,
+    "sessionStartedAt": 1796291439407,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1795769119090,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1796291441187,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/43772008-87a8-4da0-aa7b-f958a9a5772b.jsonl",
+    "status": "done",
+    "startedAt": 1796291439515,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1796291439927,
+      "sessionId": "43772008-87a8-4da0-aa7b-f958a9a5772b",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_1fd121c2-1718-4e2f-b86f-93f6a69904e7",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13610,
+        "hash": "8feb165771362223f2597a7a3cdd8c879df0764657a8e52c143097c8cf3c2288",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9365
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 9,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1796291440204,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 6026,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 973974,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 0,
+      "unwindowedMessageCount": 0,
+      "sessionId": "43772008-87a8-4da0-aa7b-f958a9a5772b"
+    },
+    "inputTokens": 2691,
+    "outputTokens": 87,
+    "totalTokens": 6787,
+    "totalTokensFresh": true,
+    "cacheRead": 4096,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1796291441201,
+    "runtimeMs": 1686
+  },
+  "agent:guihua604:openresponses-user:user_6_bbec7047-cbad-45b5-ae1d-646d8cfbe696": {
+    "sessionId": "42ed7ee7-3372-4f98-9e7b-e20d3bece5a4",
+    "updatedAt": 1796383721163,
+    "sessionStartedAt": 1796377656088,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1795769119090,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1796383721145,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/42ed7ee7-3372-4f98-9e7b-e20d3bece5a4.jsonl",
+    "status": "done",
+    "startedAt": 1796383706849,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1796383707196,
+      "sessionId": "42ed7ee7-3372-4f98-9e7b-e20d3bece5a4",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_bbec7047-cbad-45b5-ae1d-646d8cfbe696",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13610,
+        "hash": "1494036ef1b337ca5bc4a4bc001ffd029bbe83a4789c68ab5ea34523e8c74f63",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9365
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 8,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1796383707570,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 26594,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 953406,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 72,
+      "unwindowedMessageCount": 72,
+      "sessionId": "42ed7ee7-3372-4f98-9e7b-e20d3bece5a4"
+    },
+    "inputTokens": 7681,
+    "outputTokens": 1702,
+    "totalTokens": 28693,
+    "totalTokensFresh": true,
+    "cacheRead": 43520,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1796383721161,
+    "runtimeMs": 14312
+  },
+  "agent:guihua604:openresponses-user:user_6_c923c672-c8b4-4b7f-b084-3b02f5d96895": {
+    "sessionId": "577de018-d762-4e82-8296-f998f89d75e9",
+    "updatedAt": 1796637080183,
+    "sessionStartedAt": 1796636746184,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1795769119090,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1796637080167,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/577de018-d762-4e82-8296-f998f89d75e9.jsonl",
+    "status": "done",
+    "startedAt": 1796637074190,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1796637074532,
+      "sessionId": "577de018-d762-4e82-8296-f998f89d75e9",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_c923c672-c8b4-4b7f-b084-3b02f5d96895",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13610,
+        "hash": "d6c3ed8830917d489fe191479280256ec5aa357ec5c587a315c3dfbcc1b6b62e",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9365
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 8,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1796637074806,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 10541,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 969459,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 16,
+      "unwindowedMessageCount": 16,
+      "sessionId": "577de018-d762-4e82-8296-f998f89d75e9"
+    },
+    "inputTokens": 1274,
+    "outputTokens": 616,
+    "totalTokens": 9850,
+    "totalTokensFresh": true,
+    "cacheRead": 8576,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1796637080181,
+    "runtimeMs": 5991
+  },
+  "agent:guihua604:openresponses-user:user_6_33470a11-3eb8-446c-ad9e-9e77212b1bed": {
+    "sessionId": "2a324c34-8752-46df-ab09-6b59c33f9cf8",
+    "updatedAt": 1796723243186,
+    "sessionStartedAt": 1796720066625,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1795769119090,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1796723243168,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/2a324c34-8752-46df-ab09-6b59c33f9cf8.jsonl",
+    "status": "done",
+    "startedAt": 1796723237484,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "custom-api-deepseek-com",
+    "model": "deepseek-flash",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1796723237874,
+      "sessionId": "2a324c34-8752-46df-ab09-6b59c33f9cf8",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_33470a11-3eb8-446c-ad9e-9e77212b1bed",
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13610,
+        "hash": "bde4e0b110b42a6a664d375c977c2a6351f839dcf3d43f724d6526fea77fa572",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9365
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 10,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1796723238208,
+      "provider": "custom-api-deepseek-com",
+      "model": "deepseek-flash",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 31083,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 948917,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 82,
+      "unwindowedMessageCount": 82,
+      "sessionId": "2a324c34-8752-46df-ab09-6b59c33f9cf8"
+    },
+    "inputTokens": 147,
+    "outputTokens": 603,
+    "totalTokens": 20499,
+    "totalTokensFresh": true,
+    "cacheRead": 20352,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1796723243184,
+    "runtimeMs": 5700
+  },
+  "agent:guihua604:openresponses-user:user_6_81e40946-ddda-4b60-b9b5-105e57e62471": {
+    "sessionId": "23537471-f918-4efe-909c-391765971896",
+    "updatedAt": 1796893777742,
+    "sessionStartedAt": 1796888341889,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "college-data-query"
+        },
+        {
+          "name": "volc-search"
+        }
+      ],
+      "version": 1796888220639,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "462fd1ca12e56a29b821d88fdef3b3805e7c6656af5ba51749f5433faf326f8a",
+        "bytes": 1068
+      }
+    },
+    "lastInteractionAt": 1796893777721,
+    "sessionFile": "/home/node/.openclaw/agents/guihua604/sessions/23537471-f918-4efe-909c-391765971896.jsonl",
+    "status": "done",
+    "startedAt": 1796893711690,
+    "abortedLastRun": false,
+    "contextTokens": 1000000,
+    "modelProvider": "qwen",
+    "model": "qwen3.8-max",
+    "agentHarnessId": "openclaw",
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1796893711884,
+      "sessionId": "23537471-f918-4efe-909c-391765971896",
+      "sessionKey": "agent:guihua604:openresponses-user:user_6_81e40946-ddda-4b60-b9b5-105e57e62471",
+      "provider": "qwen",
+      "model": "qwen3.8-max",
+      "workspaceDir": "/home/node/.openclaw/workspace/guihua604",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 13544,
+        "hash": "6b68630c0419d974c217f33ef3c76dbe19aa9da020967e81d60377cb413fbe04",
+        "projectContextChars": 4245,
+        "nonProjectContextChars": 9299
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/AGENTS.md",
+          "missing": false,
+          "rawChars": 2029,
+          "injectedChars": 2029,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/SOUL.md",
+          "missing": false,
+          "rawChars": 480,
+          "injectedChars": 480,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/IDENTITY.md",
+          "missing": false,
+          "rawChars": 140,
+          "injectedChars": 140,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/USER.md",
+          "missing": false,
+          "rawChars": 323,
+          "injectedChars": 323,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/node/.openclaw/workspace/guihua604/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 938,
+        "hash": "cf4af0d6c22db6ce9a77b48f20d9213b74da5423531f2847330f1beacb42e7ea",
+        "entries": [
+          {
+            "name": "college-data-query",
+            "blockChars": 267
+          },
+          {
+            "name": "volc-search",
+            "blockChars": 208
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4808,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "exec",
+            "summaryChars": 446,
+            "summaryHash": "369f5e5e195c647ab1e3cfad282e6d25488d4b9fe269f1157e273a546ca80295",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 362,
+            "summaryHash": "21d78afb643a24f211fe9aa86c748f165ca82f1dc21bbaf6e3e6d6d4d4411d86",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 8,
+        "runtimeContextChars": 0
+      }
+    },
+    "contextBudgetStatus": {
+      "schemaVersion": 1,
+      "source": "pre-prompt-estimate",
+      "updatedAt": 1796893712098,
+      "provider": "qwen",
+      "model": "qwen3.8-max",
+      "route": "fits",
+      "shouldCompact": false,
+      "estimatedPromptTokens": 7101,
+      "contextTokenBudget": 1000000,
+      "promptBudgetBeforeReserve": 980000,
+      "reserveTokens": 20000,
+      "effectiveReserveTokens": 20000,
+      "remainingPromptBudgetTokens": 972899,
+      "overflowTokens": 0,
+      "toolResultReducibleChars": 0,
+      "messageCount": 8,
+      "unwindowedMessageCount": 8,
+      "sessionId": "23537471-f918-4efe-909c-391765971896"
+    },
+    "inputTokens": 12837,
+    "outputTokens": 2311,
+    "totalTokens": 12564,
+    "totalTokensFresh": true,
+    "cacheRead": 18880,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 0,
+    "endedAt": 1796893777740,
+    "runtimeMs": 66050
+  }
+}
